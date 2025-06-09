@@ -1,6 +1,19 @@
 # ConnectPlugin wiki
 On this page you can find all informations about this plugin
 
+## Setup
+**1. Invite our Discord bot** <br>
+Use the link https://invite.conbot.xyz to invite our ConnectBot to your Discord server
+
+**2. Create a token** <br>
+Use the `/token create <name>` command on your Discord server to create a new api token
+
+**3. Install this plugin** <br>
+Download an install this plugin on your Minecraft server
+
+**4. Configure Minecraft plugin** <br>
+Insert your api token from step 2 into the configuration file of the plugin
+
 ## Commands
 ### `/link`
 > This command is use to link yourself.
