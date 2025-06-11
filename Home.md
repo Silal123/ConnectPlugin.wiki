@@ -2,17 +2,21 @@
 On this page you can find all informations about this plugin
 
 ## Setup
-**1. Invite our Discord bot** <br>
-Use the link https://invite.conbot.xyz to invite our ConnectBot to your Discord server
+**1. Create a 'Server'**
+- use /setup
+- choose the Server option
+- use Create New to create a new Server
+- now you could configure a **live chat channel** or a server info channel
+- if you are ready hit save
+- close this menu
+- reopen the server menu using /setup > Servers > Your Server
+- Now copy the token in the embed
 
-**2. Create a token** <br>
-Use the `/token create <name>` command on your Discord server to create a new api token
+**2. Install the Plugin**
+Install the plugin from https://plugin.conbot.xyz
 
-**3. Install this plugin** <br>
-Download an install this plugin on your Minecraft server
-
-**4. Configure Minecraft plugin** <br>
-Insert your api token from step 2 into the configuration file of the plugin
+**3. Insert the Token**
+Insert the token into the plugin configuration
 
 ## Commands
 ### `/link`
