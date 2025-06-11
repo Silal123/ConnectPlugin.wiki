@@ -34,6 +34,19 @@ Insert your api token from step 2 into the configuration file of the plugin
 > The **key** needs to be configured in the setup menu of the discord bot
 > **Permission:** connect.data.get
 
+### `/cp scoreboard bind <objective> <key>`
+> This command is used to bind a objective to a data key
+> The **key** needs to be configured in teh setup menu of the discord bot
+> **Permission:** connect.server.setup
+
+### `/cp scoreboard remove <objective>`
+> Remove a bound scoreboard objective
+> **Permission:** connect.server.setup
+
+### `/cp scoreboard list`
+> List all bound scoreboards
+> **Permission:** connect.server.setup
+
 ## Configuration
 The configuration file is found at `/plugins/ConnectPlugin/config.yaml`:
 ```yaml
