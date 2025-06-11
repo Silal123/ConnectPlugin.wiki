@@ -12,10 +12,10 @@ On this page you can find all informations about this plugin
 - reopen the server menu using /setup > Servers > Your Server
 - Now copy the token in the embed
 
-**2. Install the Plugin**
+**2. Install the Plugin** <br>
 Install the plugin from https://plugin.conbot.xyz
 
-**3. Insert the Token**
+**3. Insert the Token** <br>
 Insert the token into the plugin configuration
 
 ## Commands
